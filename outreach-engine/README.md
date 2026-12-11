@@ -58,7 +58,13 @@ Ein Radar findet Anlässe, eine Anreicherung findet die richtige Person, ein Sch
 | [pipeline-brief](skills/pipeline-brief/SKILL.md) | Wochenbrief: was bewegt sich, was stockt, wen angehen | wöchentlich |
 | [agent-guardrails](skills/agent-guardrails/SKILL.md) | Berechtigungen, Stopps und Testsets für alle Agents | bei jeder Änderung |
 
-Dazu: [templates/signal.schema.json](templates/signal.schema.json) beschreibt das Datenformat, über das die Skills sich Signale übergeben.
+## Vorlagen
+
+- [templates/signal.schema.json](templates/signal.schema.json): Datenformat, über das die Skills sich Signale übergeben
+- [templates/agent-prompt.md](templates/agent-prompt.md): Gerüst mit sieben Blöcken für jeden geplanten Agent
+- [templates/register.md](templates/register.md): Gedächtnis der Engine (Anlässe, Namen, Dauerhinweise, Rotation, Protokoll)
+- [templates/dossier.md](templates/dossier.md): Aufbau eines Top-Dossiers
+- [templates/testset.md](templates/testset.md): Testset, Eval-Prompt und Protokoll
 
 ## Voraussetzungen
 
