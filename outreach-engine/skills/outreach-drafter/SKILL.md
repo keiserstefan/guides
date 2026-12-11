@@ -24,7 +24,7 @@ Ein Entwurf, den der Absender mit wenig Änderungen senden kann. Kurz, beim Empf
 ## Regeln
 
 - Nur Entwürfe. Kein Versand, kein Planen, kein Weiterleiten.
-- Nur für Top-Dossiers. Ein schwaches Signal bekommt keinen Entwurf, sondern einen Vermerk.
+- Nur für Top-Dossiers. Ein schwaches Signal bekommt einen Vermerk und keinen Entwurf.
 - Keine Maximalzahlen im Erstkontakt ("bis zu 30 %"). Wenn eine Zahl, dann mit Bezug (Zeitraum, Grundgesamtheit, Methode) aus der Faktenbasis.
 - Keine Behauptung über den Empfänger, die nicht belegt ist.
 - Keine Anhänge, keine Links aus fremden Quellen.
